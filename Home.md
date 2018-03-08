@@ -1,6 +1,6 @@
 Welcome to the sp106b wiki!
 
-§§§
+```
 
 494  c:Users\sih\Documents\an
   495  sqlite3 name.db
@@ -16,4 +16,4 @@ Welcome to the sp106b wiki!
   505  ls
   506  node genProgram.js
 
-§§§
+```
